@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zakaria Hadi — Portfolio</title>
+<script>
+  /* set theme + lang before paint to avoid flash */
+  (function () {
+    try {
+      var t = localStorage.getItem('zhTheme');
+      if (t !== 'light' && t !== 'dark') t = 'light';
+      document.documentElement.setAttribute('data-theme', t);
+      var l = localStorage.getItem('zhLang');
+      if (l !== 'fr' && l !== 'en') l = 'fr';
+      document.documentElement.setAttribute('lang', l);
+    } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/book.css">
+</head>
+<body>
+
+<!-- ============ CHROME ============ -->
+<div class="brand-mark">
+  <span class="bm-emblem" id="brandEmblem">ZH</span>
+  <span id="brandName">Zakaria Hadi</span>
+</div>
+
+<div class="toolbar">
+  <button class="tool-btn" id="langToggle" type="button" aria-label="Changer de langue">
+    <span id="langLabel">EN</span>
+  </button>
+  <button class="tool-btn" id="themeToggle" type="button" aria-label="Basculer le thème">
+    <svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19" stroke-linecap="round"/></svg>
+    <span id="themeLabel">Sombre</span>
+  </button>
+  <!-- <a class="ds-link tool-btn" href="">
+    <span id="dsLinkLabel"></span>
+    <span aria-hidden="true">&#8599;</span>
+  </a> -->
+  <span id="dsLinkLabel" style="display: none;"></span>
+</div>
+
+<nav class="quicknav" id="quicknav" aria-label="Navigation rapide"></nav>
+
+<button class="turn prev" id="turnPrev" aria-label="Page précédente">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+<button class="turn next" id="turnNext" aria-label="Page suivante">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<div class="progress">
+  <span id="progNum">Cover</span>
+  <span class="bar"><i id="progFill"></i></span>
+</div>
+<div class="hint" id="hint"></div>
+
+<!-- ============ BOOK ============ -->
+<div class="stage" role="region" aria-label="Portfolio">
+  <div class="book-wrap">
+    <div class="book closed" id="book">
+
+      <div class="page left"  id="pageLeft"></div>
+      <div class="page right" id="pageRight"></div>
+
+      <div class="flipper" id="flipper" aria-hidden="true">
+        <div class="face front"><div class="face-inner"></div></div>
+        <div class="face back"><div class="face-inner"></div></div>
+        <div class="shade"></div>
+      </div>
+
+      <div class="cover" id="cover" role="button" tabindex="0" aria-label="Ouvrir le portfolio">
+        <div class="cover-frame">
+          <div class="cover-foot" id="coverFoot">Portfolio · MMXXVI</div>
+          <div>
+            <div class="emblem" id="coverEmblem">ZH</div>
+            <h1 id="coverName">Zakaria<br>Hadi</h1>
+            <div class="cover-title" id="coverTitle">Senior Backend Engineer &amp; DevSecOps</div>
+          </div>
+          <button class="cover-open-btn" id="coverOpen">
+            <span id="coverOpenLabel">Ouvrir le portfolio</span>
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="scroll-prompt" id="scrollPrompt" aria-hidden="true">
+  <span id="scrollPromptLabel">Défiler pour fermer</span>
+  <span class="arrow"></span>
+</div>
+
+<!-- ============ MOBILE FALLBACK ============ -->
+<div class="mobile-only" id="mobile"></div>
+
+<!-- ============ AFTERWORD ============ -->
+<section class="afterword" id="afterword" aria-label="Au-delà des pages"></section>
+
+<!-- Content (editable) — loaded as scripts so it works offline & after export -->
+<script src="content/fr.js"></script>
+<script src="content/en.js"></script>
+<script src="assets/mobile.js"></script>
+<script src="assets/book.js"></script>
+
+</body>
+</html>
