@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zakaria Hadi — Système de design</title>
+<script>
+  /* set theme before paint to avoid flash (shared key with the portfolio) */
+  (function () {
+    try {
+      var t = localStorage.getItem('zhTheme');
+      if (t !== 'light' && t !== 'dark') t = 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/styleguide.css">
+</head>
+<body class="ds">
+<div class="ds-shell">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="ds-side">
+    <div class="mark">
+      <span class="em">ZH</span>
+      <span class="nm">Zakaria Hadi</span>
+    </div>
+    <p class="sub">Système de design · v1.0</p>
+    <nav>
+      <ul class="ds-nav" id="dsNav">
+        <li><a href="#foundations" class="active">Fondations</a></li>
+        <li><a href="#color">Couleurs</a></li>
+        <li><a href="#type">Typographie</a></li>
+        <li><a href="#spacing">Espacement &amp; grille</a></li>
+        <li><a href="#elevation">Rayons &amp; élévation</a></li>
+        <li><a href="#motion">Motion</a></li>
+        <li><a href="#components">Composants</a></li>
+      </ul>
+    </nav>
+    <button class="ds-theme" id="themeToggle" type="button" aria-label="Basculer le thème">
+      <svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19" stroke-linecap="round"/></svg>
+      <span id="themeLabel">Sombre</span>
+    </button>
+    <a class="back" href="Portfolio Book.html">&#8592; Ouvrir le portfolio</a>
+  </aside>
+
+  <!-- ============ MAIN ============ -->
+  <main class="ds-main">
+
+    <!-- MASTHEAD -->
+    <header class="ds-hero">
+      <div class="kicker">Le système derrière le livre</div>
+      <h1>Un système <em>tech-éditorial</em><br>pour un portfolio moderne</h1>
+      <p>Un langage visuel sobre et neutre — encre et ardoise, accents froids discrets,
+      un sans-serif géométrique épaulé d'un mono technique — décliné en jetons (tokens)
+      et composants réutilisables, en thème clair comme sombre.</p>
+    </header>
+
+    <!-- FOUNDATIONS -->
+    <section class="ds-section" id="foundations">
+      <header>
+        <div class="sec-num">01 — Fondations</div>
+        <h2>Principes</h2>
+        <p class="sec-desc">Quatre engagements guident chaque décision du système.</p>
+      </header>
+      <div class="swatch-grid" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr));">
+        <div class="specimen" style="margin:0;">
+          <div class="state-label">Principe 01</div>
+          <h4 class="sample-h4">La sobriété avant l'ornement</h4>
+          <p class="sample-bmd" style="color:var(--ink-soft); margin:8px 0 0;">L'espace et la hiérarchie font le travail ; la décoration reste un détail, jamais le message.</p>
+        </div>
+        <div class="specimen" style="margin:0;">
+          <div class="state-label">Principe 02</div>
+          <h4 class="sample-h4">Neutre, jamais clinique</h4>
+          <p class="sample-bmd" style="color:var(--ink-soft); margin:8px 0 0;">Pas de noir ni de blanc purs — chaque neutre tire vers l'encre ou l'ardoise ; les accents restent froids et discrets.</p>
+        </div>
+        <div class="specimen" style="margin:0;">
+          <div class="state-label">Principe 03</div>
+          <h4 class="sample-h4">La typographie porte le ton</h4>
+          <p class="sample-bmd" style="color:var(--ink-soft); margin:8px 0 0;">Un sans-serif géométrique pour les titres, un mono technique pour les détails : le ton avant l'image.</p>
+        </div>
+        <div class="specimen" style="margin:0;">
+          <div class="state-label">Principe 04</div>
+          <h4 class="sample-h4">Deux thèmes, une intention</h4>
+          <p class="sample-bmd" style="color:var(--ink-soft); margin:8px 0 0;">Clair et sombre partagent les mêmes jetons ; le mouvement imite le poids d'une page que l'on tourne — jamais tape-à-l'œil.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLOR -->
+    <section class="ds-section" id="color">
+      <header>
+        <div class="sec-num">02 — Couleurs</div>
+        <h2>Jetons de couleur</h2>
+        <p class="sec-desc">Une base de neutres froids-chauds (papier &amp; ardoise) et quatre
+        accents froids qui donnent à chaque section son identité. Le rouge est réservé aux états d'erreur.</p>
+      </header>
+
+      <div class="ds-subhead">Surfaces &amp; papier</div>
+      <div class="swatch-grid">
+        <div class="swatch"><div class="chip" style="background:var(--paper)"></div><div class="meta"><div class="nm">Papier</div><div class="hex">--paper · fond des pages</div></div></div>
+        <div class="swatch"><div class="chip" style="background:var(--paper-2)"></div><div class="meta"><div class="nm">Papier alt</div><div class="hex">--paper-2 · sections</div></div></div>
+        <div class="swatch"><div class="chip" style="background:var(--surface)"></div><div class="meta"><div class="nm">Surface</div><div class="hex">--surface · cartes</div></div></div>
+        <div class="swatch"><div class="chip" style="background:var(--surface-sunken)"></div><div class="meta"><div class="nm">Surface creuse</div><div class="hex">--surface-sunken · puces, pistes</div></div></div>
+        <div class="swatch"><div class="chip" style="background:var(--desk-2)"></div><div class="meta"><div class="nm">Plan de travail</div><div class="hex">--desk-2 · scène du livre</div></div></div>
+      </div>
+
+      <div class="ds-subhead">Accents — identité de section</div>
+      <div class="swatch-grid">
+        <div class="swatch"><div class="chip" style="background:var(--accent)"></div><div class="meta"><div class="nm">Bleu</div><div class="hex">--accent · Profil / primaire</div></div></div>
+        <div class="swatch"><div class="chip" style="background:var(--sage)"></div><div class="meta"><div class="nm">Sarcelle</div><div class="hex">--sage · Formation</div></div></div>
+        <div class="swatch"><div class="chip" style="background:var(--dusty-blue-deep)"></div><div class="meta"><div class="nm">Bleu acier</div><div class="hex">--dusty-blue-deep · Expérience</div></div></div>
+        <div class="swatch"><div class="chip" style="background:var(--violet)"></div><div class="meta"><div class="nm">Violet</div><div class="hex">--violet · Compétences</div></div></div>
+      </div>
+
+      <div class="ds-subhead">Texte &amp; utilitaire</div>
+      <div class="swatch-grid">
+        <div class="swatch"><div class="chip" style="background:var(--ink)"></div><div class="meta"><div class="nm">Encre</div><div class="hex">--ink · texte principal</div></div></div>
+        <div class="swatch"><div class="chip" style="background:var(--ink-soft)"></div><div class="meta"><div class="nm">Encre douce</div><div class="hex">--ink-soft · secondaire</div></div></div>
+        <div class="swatch"><div class="chip" style="background:var(--ink-faint)"></div><div class="meta"><div class="nm">Encre estompée</div><div class="hex">--ink-faint · légendes</div></div></div>
+        <div class="swatch"><div class="chip" style="background:var(--burgundy)"></div><div class="meta"><div class="nm">Rouge</div><div class="hex">--burgundy · erreur / danger</div></div></div>
+      </div>
+
+      <div class="ds-subhead">Bordures</div>
+      <div class="swatch-grid">
+        <div class="swatch"><div class="chip" style="background:var(--border)"></div><div class="meta"><div class="nm">Bordure</div><div class="hex">--border · contours</div></div></div>
+        <div class="swatch"><div class="chip" style="background:var(--border-strong)"></div><div class="meta"><div class="nm">Bordure forte</div><div class="hex">--border-strong · règles, focus</div></div></div>
+      </div>
+    </section>
+
+    <!-- TYPOGRAPHY -->
+    <section class="ds-section" id="type">
+      <header>
+        <div class="sec-num">03 — Typographie</div>
+        <h2>Typographie</h2>
+        <p class="sec-desc">Space Grotesk porte la voix des titres : géométrique, contemporaine.
+        IBM Plex Sans assure le corps de texte et l'UI ; IBM Plex Mono signe les détails techniques.</p>
+      </header>
+
+      <div class="font-pair" style="grid-template-columns:repeat(3,1fr);">
+        <div class="font-card">
+          <div class="big" style="font-family:var(--font-display); font-weight:600;">Aa Rg</div>
+          <div class="nm">Space Grotesk — Display &amp; titres</div>
+          <div class="gly" style="font-family:var(--font-display);">ABCDEFGHIJ · 0123456789</div>
+        </div>
+        <div class="font-card">
+          <div class="big" style="font-family:var(--font-body);">Aa Rg</div>
+          <div class="nm">IBM Plex Sans — Texte &amp; UI</div>
+          <div class="gly" style="font-family:var(--font-body);">abcdefghij · The quick brown fox</div>
+        </div>
+        <div class="font-card">
+          <div class="big" style="font-family:var(--font-mono); font-weight:500;">Aa 01</div>
+          <div class="nm">IBM Plex Mono — Détails &amp; labels</div>
+          <div class="gly" style="font-family:var(--font-mono); font-size:0.92rem;">const role = "devsecops";</div>
+        </div>
+      </div>
+
+      <div class="ds-subhead">Échelle typographique</div>
+      <div class="type-row"><div class="sample-display">Display</div><div class="spec"><b>H1 / Display</b> · Space Grotesk 700<br>clamp 2.4–4.1rem · LH 1.08<br>Interlettrage −0.02em</div></div>
+      <div class="type-row"><div class="sample-h1">Titre un</div><div class="spec"><b>H1</b> · Space Grotesk 700<br>clamp 2.0–3.1rem · LH 1.08</div></div>
+      <div class="type-row"><div class="sample-h2">Titre deux</div><div class="spec"><b>H2</b> · Space Grotesk 600<br>clamp 1.55–2.2rem · LH 1.32</div></div>
+      <div class="type-row"><div class="sample-h3">Titre trois</div><div class="spec"><b>H3</b> · Space Grotesk 600<br>clamp 1.25–1.55rem · LH 1.32</div></div>
+      <div class="type-row"><div class="sample-h4">Titre quatre</div><div class="spec"><b>H4</b> · Space Grotesk 600<br>1.12rem · LH 1.32</div></div>
+      <div class="type-row"><div class="sample-blg">Body Large — une voix claire, posée et lisible.</div><div class="spec"><b>Body Large</b> · IBM Plex Sans 400<br>1.12rem · LH 1.62</div></div>
+      <div class="type-row"><div class="sample-bmd">Body Medium — hiérarchie nette, espace généreux et détails qui récompensent un second regard.</div><div class="spec"><b>Body Medium</b> · IBM Plex Sans 400<br>1.0rem · LH 1.62</div></div>
+      <div class="type-row"><div class="sample-cap">Caption · Mono en capitales</div><div class="spec"><b>Caption</b> · IBM Plex Mono 500<br>0.72rem · CAPITALES<br>Interlettrage 0.18em</div></div>
+    </section>
+
+    <!-- SPACING -->
+    <section class="ds-section" id="spacing">
+      <header>
+        <div class="sec-num">04 — Espacement &amp; grille</div>
+        <h2>Système d'espacement</h2>
+        <p class="sec-desc">Une grille de base de 4px régit marges, paddings et rythme.
+        Les paliers portent le nom de leur valeur en pixels, pour plus de clarté.</p>
+      </header>
+      <div class="ds-subhead">Échelle (base 4px)</div>
+      <div>
+        <div class="scale-row"><span class="lab">--sp-1 · 4px</span><span class="bar" style="width:4px"></span></div>
+        <div class="scale-row"><span class="lab">--sp-2 · 8px</span><span class="bar" style="width:8px"></span></div>
+        <div class="scale-row"><span class="lab">--sp-3 · 12px</span><span class="bar" style="width:12px"></span></div>
+        <div class="scale-row"><span class="lab">--sp-4 · 16px</span><span class="bar" style="width:16px"></span></div>
+        <div class="scale-row"><span class="lab">--sp-6 · 24px</span><span class="bar" style="width:24px"></span></div>
+        <div class="scale-row"><span class="lab">--sp-8 · 32px</span><span class="bar" style="width:32px"></span></div>
+        <div class="scale-row"><span class="lab">--sp-12 · 48px</span><span class="bar" style="width:48px"></span></div>
+        <div class="scale-row"><span class="lab">--sp-16 · 64px</span><span class="bar" style="width:64px"></span></div>
+        <div class="scale-row"><span class="lab">--sp-24 · 96px</span><span class="bar" style="width:96px"></span></div>
+      </div>
+      <div class="ds-subhead">Application</div>
+      <table class="token-table">
+        <thead><tr><th style="width:30%">Contexte</th><th style="width:25%">Jeton</th><th>Usage</th></tr></thead>
+        <tbody>
+          <tr><td>Marge de page (livre)</td><td class="tk">--sp-10 / --sp-12</td><td>Padding intérieur de chaque page</td></tr>
+          <tr><td>Padding de composant</td><td class="tk">--sp-5 / --sp-6</td><td>Cartes, spécimens, modales</td></tr>
+          <tr><td>Rythme de texte</td><td class="tk">--sp-4</td><td>Entre paragraphes &amp; entrées</td></tr>
+          <tr><td>Gap de groupe en ligne</td><td class="tk">--sp-2 / --sp-3</td><td>Puces, tags, boutons</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ELEVATION -->
+    <section class="ds-section" id="elevation">
+      <header>
+        <div class="sec-num">05 — Rayons &amp; élévation</div>
+        <h2>Rayons &amp; élévation</h2>
+        <p class="sec-desc">Des rayons doux et mesurés gardent l'aspect éditorial.
+        Les ombres sont neutres — sans teinte parasite, plus profondes en thème sombre.</p>
+      </header>
+      <div class="ds-subhead">Rayons d'angle</div>
+      <div class="demo-grid">
+        <div class="demo-box" style="border-radius:var(--r-sm)"><span class="t">--r-sm · 4px</span></div>
+        <div class="demo-box" style="border-radius:var(--r-md)"><span class="t">--r-md · 8px</span></div>
+        <div class="demo-box" style="border-radius:var(--r-lg)"><span class="t">--r-lg · 14px</span></div>
+        <div class="demo-box" style="border-radius:var(--r-pill)"><span class="t">--r-pill</span></div>
+      </div>
+      <div class="ds-subhead">Élévation</div>
+      <div class="demo-grid">
+        <div class="shadow-box" style="box-shadow:var(--sh-sm)"><span class="t">--sh-sm</span></div>
+        <div class="shadow-box" style="box-shadow:var(--sh-md)"><span class="t">--sh-md</span></div>
+        <div class="shadow-box" style="box-shadow:var(--sh-lg)"><span class="t">--sh-lg</span></div>
+      </div>
+    </section>
+
+    <!-- MOTION -->
+    <section class="ds-section" id="motion">
+      <header>
+        <div class="sec-num">06 — Motion</div>
+        <h2>Système de mouvement</h2>
+        <p class="sec-desc">Le mouvement doit évoquer le papier : du poids sur la page qui se tourne,
+        de la légèreté sur les retours d'interface. Survolez un point pour prévisualiser chaque courbe.</p>
+      </header>
+      <div class="motion-list">
+        <div class="motion-item"><div><div class="mn">Page qui tourne</div></div><div class="mt">820ms</div><div class="md"><span class="motion-ball" data-dur="820"></span> &nbsp;ease-flip · la rotation de la reliure</div></div>
+        <div class="motion-item"><div><div class="mn">Saut de section</div></div><div class="mt">420ms</div><div class="md"><span class="motion-ball" data-dur="420"></span> &nbsp;ease-out · navigation rapide entre spreads</div></div>
+        <div class="motion-item"><div><div class="mn">Retour au survol</div></div><div class="mt">200ms</div><div class="md"><span class="motion-ball" data-dur="200"></span> &nbsp;ease-soft · boutons, liens, cartes</div></div>
+        <div class="motion-item"><div><div class="mn">Micro / rapide</div></div><div class="mt">130ms</div><div class="md"><span class="motion-ball" data-dur="130"></span> &nbsp;ease-soft · focus, bascules</div></div>
+      </div>
+      <p class="sample-bmd" style="color:var(--ink-soft); margin-top:24px;">Tout le mouvement respecte <code style="font-family:var(--font-mono); font-size:0.85em;">prefers-reduced-motion</code> — les transitions deviennent quasi instantanées pour qui le demande.</p>
+    </section>
+
+    <!-- COMPONENTS -->
+    <section class="ds-section" id="components" style="border-bottom:none;">
+      <header>
+        <div class="sec-num">07 — Composants</div>
+        <h2>Bibliothèque de composants</h2>
+        <p class="sec-desc">Des briques réutilisables présentées dans leurs différents états.</p>
+      </header>
+
+      <div class="ds-subhead">Boutons</div>
+      <div class="specimen">
+        <div class="state-label">Primaire</div>
+        <div class="specimen-row" style="margin-bottom:24px;">
+          <div class="state-cell"><span class="state-label">Défaut</span><button class="btn btn-primary">Ouvrir le portfolio</button></div>
+          <div class="state-cell"><span class="state-label">Survol</span><button class="btn btn-primary" style="background:var(--deep-bronze); transform:translateY(-1px); box-shadow:var(--sh-md);">Ouvrir le portfolio</button></div>
+          <div class="state-cell"><span class="state-label">Focus</span><button class="btn btn-primary is-focus">Ouvrir le portfolio</button></div>
+          <div class="state-cell"><span class="state-label">Désactivé</span><button class="btn btn-primary is-disabled" disabled>Ouvrir le portfolio</button></div>
+        </div>
+        <div class="state-label">Secondaire &amp; fantôme</div>
+        <div class="specimen-row">
+          <div class="state-cell"><span class="state-label">Secondaire</span><button class="btn btn-secondary">Télécharger le CV</button></div>
+          <div class="state-cell"><span class="state-label">Sec · désactivé</span><button class="btn btn-secondary is-disabled" disabled>Télécharger le CV</button></div>
+          <div class="state-cell"><span class="state-label">Fantôme</span><button class="btn btn-ghost">En savoir plus &#8594;</button></div>
+        </div>
+      </div>
+
+      <div class="ds-subhead">Navigation &amp; onglets</div>
+      <div class="specimen">
+        <span class="state-label">Navigation rapide (pilule)</span>
+        <nav class="nav-demo" style="margin-bottom:24px;">
+          <a href="#" class="active">Profil</a>
+          <a href="#">Formation</a>
+          <a href="#">Expérience</a>
+          <a href="#">Compétences</a>
+        </nav>
+        <span class="state-label">Onglets de section (souligné)</span>
+        <nav class="tabs-demo">
+          <a href="#" class="active">Aperçu</a>
+          <a href="#">Détails</a>
+          <a href="#">Résultats</a>
+        </nav>
+      </div>
+
+      <div class="ds-subhead">Cartes &amp; mise en avant</div>
+      <div class="specimen">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-bottom:20px;">
+          <div class="card">
+            <div class="ph img-slot"><span>image 16:9</span></div>
+            <div class="bd"><div class="et">Certification</div><h4>CKS — Kubernetes Security</h4><p>Sécurité Kubernetes, CNCF, 2024.</p></div>
+          </div>
+          <div class="card">
+            <div class="ph img-slot"><span>image 16:9</span></div>
+            <div class="bd"><div class="et">Reconnaissance</div><h4>AWS Solutions Architect</h4><p>Niveau Professional, 2022.</p></div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="ph img-slot"><span>capture 3:2</span></div>
+          <div class="bd">
+            <div class="et" style="font-family:var(--font-mono); font-size:0.6rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent);">Projet phare</div>
+            <h4>Plateforme de paiement — refonte</h4>
+            <p class="sample-bmd" style="color:var(--ink-soft); margin:4px 0 0;">Migration d'un monolithe vers une architecture micro-services event-driven, zéro downtime.</p>
+            <div class="tags"><span>Go</span><span>Kubernetes</span><span>Kafka</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ds-subhead">Frise &amp; indicateurs de compétence</div>
+      <div class="specimen">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:40px;">
+          <div>
+            <span class="state-label">Élément de frise</span>
+            <ul class="timeline" style="margin-top:14px; --section:var(--dusty-blue-deep);">
+              <li><span class="yr">2021 — Présent</span><div class="role">Senior Backend Engineer &amp; DevSecOps</div><div class="org">Scale-up FinTech</div></li>
+              <li><span class="yr">2018 — 2021</span><div class="role">Backend Engineer</div><div class="org">Plateforme SaaS</div></li>
+            </ul>
+          </div>
+          <div class="skill-demo">
+            <span class="state-label">Barre &amp; jauge à points</span>
+            <div style="margin-top:14px; --section:var(--violet);">
+              <div class="skill" style="margin-bottom:16px;"><div class="top"><span class="name">DevSecOps</span><span class="lvl">Expert</span></div><div class="track"><div class="fill" style="width:90%"></div></div></div>
+              <div style="display:flex; justify-content:space-between; align-items:center;"><span class="sample-bmd">Cloud / K8s</span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ds-subhead">Champs de formulaire</div>
+      <div class="specimen">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:32px;">
+          <div>
+            <div class="field"><label>Nom complet</label><input type="text" placeholder="Votre nom"></div>
+            <div class="field"><label>Email — focus</label><input type="email" value="contact@zakariahadi.com" style="border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft); background:var(--surface-raised);"></div>
+          </div>
+          <div>
+            <div class="field is-error"><label>Email — erreur</label><input type="email" value="pas-un-email"><div class="msg">Veuillez saisir une adresse email valide.</div></div>
+            <div class="field is-disabled"><label>Sujet — désactivé</label><input type="text" value="Indisponible" disabled></div>
+          </div>
+        </div>
+        <div class="field" style="max-width:100%;"><label>Message</label><textarea rows="3" placeholder="Parlez-moi de votre projet…"></textarea></div>
+      </div>
+
+      <div class="ds-subhead">Infobulle &amp; modale</div>
+      <div class="specimen">
+        <div style="display:flex; gap:48px; align-items:flex-start; flex-wrap:wrap;">
+          <div>
+            <span class="state-label">Infobulle</span>
+            <div style="padding-top:34px;">
+              <span class="tip"><span class="bubble">Télécharger en PDF</span><button class="btn btn-secondary">Télécharger le CV</button></span>
+            </div>
+          </div>
+          <div style="flex:1; min-width:320px;">
+            <span class="state-label">Modale</span>
+            <div class="modal-demo">
+              <div class="scrim"></div>
+              <div class="modal-card">
+                <h4>Me contacter</h4>
+                <p>Envoyez un mot, je réponds sous deux jours ouvrés.</p>
+                <div class="acts"><button class="btn btn-ghost">Annuler</button><button class="btn btn-primary">Envoyer</button></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <footer style="padding:48px 64px; color:var(--ink-faint); font-family:var(--font-mono); font-size:0.7rem; letter-spacing:0.12em; text-transform:uppercase; border-top:1px solid var(--border);">
+      Zakaria Hadi · Système de design v1.0 · MMXXVI &nbsp;·&nbsp; <a href="Portfolio Book.html" style="color:var(--accent);">Ouvrir le portfolio &#8594;</a>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+  // theme toggle (shared localStorage key with the portfolio)
+  (function () {
+    var btn = document.getElementById('themeToggle');
+    var label = document.getElementById('themeLabel');
+    function sync() {
+      var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      label.textContent = dark ? 'Clair' : 'Sombre';
+    }
+    sync();
+    btn.addEventListener('click', function () {
+      var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      var next = dark ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('zhTheme', next); } catch (e) {}
+      sync();
+    });
+  })();
+
+  // scrollspy
+  const links = [...document.querySelectorAll('#dsNav a')];
+  const map = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        links.forEach(l => l.classList.remove('active'));
+        const a = map.get(e.target.id);
+        if (a) a.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-20% 0px -70% 0px' });
+  document.querySelectorAll('.ds-section').forEach(s => obs.observe(s));
+
+  links.forEach(a => a.addEventListener('click', (e) => {
+    e.preventDefault();
+    const el = document.getElementById(a.getAttribute('href').slice(1));
+    if (el) window.scrollTo({ top: el.offsetTop, behavior: 'smooth' });
+  }));
+
+  // motion ball preview on hover
+  document.querySelectorAll('.motion-ball').forEach(b => {
+    const dur = +b.dataset.dur;
+    const run = () => { b.animate(
+      [{ transform: 'translateX(0)' }, { transform: 'translateX(120px)' }, { transform: 'translateX(0)' }],
+      { duration: dur * 2, easing: 'cubic-bezier(0.22,0.61,0.36,1)' }); };
+    b.parentElement.parentElement.addEventListener('mouseenter', run);
+  });
+</script>
+</body>
+</html>
