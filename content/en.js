@@ -1,6 +1,6 @@
 /* ============================================================
-   CONTENU — ENGLISH
-   Edit the object below freely (same fields as before).
+   CONTENU — ENGLISH  (based on Zakaria Hadi's CV)
+   Edit the object below freely.
    Loaded via <script> → works locally AND after export.
    ============================================================ */
 window.ZH_CONTENT = window.ZH_CONTENT || {};
@@ -10,9 +10,9 @@ window.ZH_CONTENT.en = {
     "first": "Zakaria",
     "last": "Hadi",
     "initials": "ZH",
-    "role": "Senior Backend Engineer & DevSecOps",
-    "tagline": "I design distributed, secure, AI-driven back-end architectures — from the API to production.",
-    "email": "contact@zakariahadi.com",
+    "role": "Senior Backend & DevSecOps Engineer",
+    "tagline": "Backend & DevOps engineer — distributed architectures, cloud-native and AI-centric platforms, from design to production.",
+    "email": "hadizakaria@yahoo.com",
     "phone": "+33 7 66 76 94 76",
     "location": "Paris, France",
     "links": [
@@ -33,13 +33,24 @@ window.ZH_CONTENT.en = {
   },
   "cover": {
     "kicker": "Portfolio · MMXXVI",
-    "role": "Senior Backend Engineer & DevSecOps",
+    "role": "Senior Backend & DevSecOps Engineer",
     "open": "Open the portfolio"
+  },
+  "cv": "assets/Zakaria-Hadi-CV.pdf",
+  "closing": {
+    "title": "Contact",
+    "thanksTitle": "Thank you",
+    "thanksNote": "Thanks for reading through this portfolio. Let's close the book — and keep in touch.",
+    "kicker": "Let's stay in touch",
+    "desc": "Backend & DevSecOps engineer based in Paris. Find my code, my background and my resume below.",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "cvLabel": "Download resume"
   },
   "nav": [
     { "key": "cover", "label": "Cover" },
     { "key": "about", "label": "About" },
-    { "key": "education", "label": "Education" },
+    { "key": "education", "label": "Projects" },
     { "key": "experience", "label": "Experience" },
     { "key": "skills", "label": "Skills" }
   ],
@@ -48,7 +59,7 @@ window.ZH_CONTENT.en = {
       "title": "About",
       "left": {
         "eyebrow": "Curriculum Vitae",
-        "intro": "A Backend & DevSecOps engineer, I build robust distributed platforms where security, observability and generative AI are designed in from the very first line.",
+        "intro": "A Backend & DevOps engineer, I build cloud-native distributed architectures and AI-centric platforms — from technical design through to production operations.",
         "meta": [
           { "k": "Email", "type": "email" },
           { "k": "Phone", "type": "phone" },
@@ -59,45 +70,44 @@ window.ZH_CONTENT.en = {
       "right": {
         "eyebrow": "Profile",
         "title": "A note on the work",
-        "note": "For 6 years I've helped Egis Group ship RAG platforms, microservices architectures and secure CI/CD pipelines — from API design to fully automated deployment, with care for detail and resilience.",
+        "note": "Six years building distributed architectures, cloud-native platforms and AI-centric solutions. Expert in Python/Django and JavaScript/Node, infrastructure and service orchestration, DevSecOps and MLOps — I work across the whole chain, from technical design to production, to build systems that are performant, robust, scalable and built to evolve.",
         "stats": [
-          { "num": "6", "lab": "Years at Egis Group" },
+          { "num": "6", "lab": "Years of experience" },
           { "num": "3", "lab": "AI platforms shipped" },
-          { "num": "670+ GB", "lab": "Data indexed (IRIS)" }
+          { "num": "670 GB", "lab": "Indexed data (IRIS)" }
         ],
         "strengthsLabel": "Key strengths",
-        "strengths": ["Event-driven architectures", "Application security & ISO 27001", "CI/CD & Kubernetes", "Generative AI & RAG"],
-        "quote": "You know a system is good when you no longer have to think about it: it holds, it ships and it watches itself."
+        "strengths": ["Distributed systems", "Cloud-native", "DevSecOps", "MLOps"],
+        "quote": "From design to production: a good system should be performant, robust and scalable — and stay that way without you having to think about it."
       }
     },
     "education": {
-      "title": "Education",
+      "title": "Projects",
       "left": {
-        "eyebrow": "Academic",
-        "title": "Education & Degrees",
-        "intro": "A solid foundation in science, systems and software engineering, complemented by a DevOps specialization.",
+        "eyebrow": "Selected work",
+        "title": "Featured projects",
+        "intro": "Three platforms designed and industrialised at Egis Group, at the crossroads of back-end, cloud and AI.",
         "entries": [
-          { "yr": "2020 — 2021", "deg": "Master's in IT Project Management – DevOps Design", "school": "Passerelle des Métiers du Numérique, Nanterre" },
-          { "yr": "2017 — 2020", "deg": "Software Engineering & Systems Integration Degree", "school": "FST Mohammedia — University of Technology of Belfort-Montbéliard" },
-          { "yr": "2015 — 2017", "deg": "University Diploma in Science & Technology (Math-CS-Physics)", "school": "Faculty of Science and Technology of Settat" }
+          { "yr": "RAG platform", "deg": "IRIS — large-scale document search", "school": "Semantic search, generative AI and an LLM-based conversational chat over 670+ GB of documents (PDF, DOCX) for contextualised answers." },
+          { "yr": "LLM-driven", "deg": "Velocity — secure artifact deployment", "school": "MCP server \u201cgitlab-gateway\u201d, multi-tenant deployment tunnel isolated per project, dynamic Docker & GitLab CI templates." },
+          { "yr": "Full-stack AI", "deg": "SustainEcho — building life-cycle analysis", "school": "Django/React platform, AWS infrastructure, NLP inference cost optimisation via AWS Lambda." }
         ],
-        "tagsLabel": "Key skills",
-        "tags": ["Kubernetes", "AWS", "Terraform", "ISO 27001"]
+        "tagsLabel": "Key technologies",
+        "tags": ["RAG", "MCP", "ElasticSearch", "OpenAI", "Django", "React", "AWS Lambda"]
       },
       "right": {
-        "eyebrow": "Continued Practice",
-        "title": "Technical Deep Dives",
-        "intro": "Continuous learning throughout each project, with a strong focus on security and applied AI.",
+        "eyebrow": "Focus",
+        "title": "Velocity — LLM-driven deployment",
+        "intro": "A closer look at the platform that makes artifact deployment natively consumable by LLM agents, in a secure environment.",
         "entries": [
-          { "yr": "2024 — 2026", "deg": "Application security & semantic search (RAG, embeddings)", "school": "IRIS Project — Egis Group" },
-          { "yr": "2022 — 2024", "deg": "MCP architecture & LLM-driven deployment", "school": "Velocity Project — Egis Group" },
-          { "yr": "2020 — 2022", "deg": "ISO 27001 compliance & access security (Keycloak, IAM)", "school": "SustainEcho Project — Egis Group" }
+          { "yr": "MCP", "deg": "\u201cgitlab-gateway\u201d server", "school": "Exposes an artifact-deployment service natively consumable by LLM models." },
+          { "yr": "Isolation", "deg": "Multi-tenant tunnel", "school": "Per-project network isolation guaranteeing strict separation of each artifact's environments." },
+          { "yr": "Automation", "deg": "Dynamic templates", "school": "Dockerfile & GitLab CI generated from the chosen stack, with quality and security controls built in." }
         ],
-        "metaLabel": "Additional qualifications",
+        "metaLabel": "Observability",
         "meta": [
-          { "k": "Languages", "v": "Arabic (native), French (fluent), English (fluent)" },
-          { "k": "Role", "v": "Technical mentoring & code reviews (React.js)" },
-          { "k": "Focus", "v": "DevSecOps, MLOps & cloud-native architectures" }
+          { "k": "Monitoring", "v": "Prometheus · Loki · Grafana · Sentry" },
+          { "k": "Dashboard", "v": "Resource-usage metrics per deployed artifact" }
         ]
       }
     },
@@ -106,26 +116,28 @@ window.ZH_CONTENT.en = {
       "left": {
         "eyebrow": "Career",
         "title": "Experience",
+        "intro": "Senior Backend & DevSecOps Engineer at Egis Group — six years on a single platform, from architecture through to production.",
         "timeline": [
-          { "yr": "2024 — 2026", "role": "Senior Backend & DevSecOps Engineer — IRIS Project", "org": "Egis Group, Paris" },
-          { "yr": "2022 — 2024", "role": "Senior Backend & DevSecOps Engineer — Velocity Project", "org": "Egis Group, Paris" },
-          { "yr": "2020 — 2022", "role": "Backend & DevOps Engineer — SustainEcho Project", "org": "Egis Group, Paris" }
-        ]
+          { "yr": "Sep 2020 — Jul 2026 · 6 yrs", "role": "Senior Backend & DevSecOps Engineer", "org": "Egis Group — Paris" }
+        ],
+        "scopeLabel": "Scope",
+        "scope": ["Microservices architecture", "Security / ISO 27001", "CI/CD", "Kubernetes", "Observability"]
       },
       "right": {
         "eyebrow": "Impact",
-        "title": "Results & Impact",
-        "intro": "As Senior Backend & DevSecOps Engineer at Egis Group —",
+        "title": "Responsibilities & achievements",
+        "intro": "At Egis Group —",
         "bullets": [
-          "Designed an event-driven micro-services architecture with gRPC inter-service communication for a RAG platform processing 670+ GB of documents.",
-          "Built a hybrid search engine (ElasticSearch + OpenAI embeddings) combining vector search, full-text search and metadata filtering.",
-          "Industrialized CI/CD pipelines (GitLab CI, SonarQube, Trivy) and Kubernetes deployments via Helm Charts.",
-          "Implemented centralized authentication (Keycloak — OAuth2/OIDC/SSO) and contributed to ISO 27001 compliance."
+          "Distributed, event-driven microservices architecture with gRPC inter-service communication.",
+          "Python/Django REST APIs with asynchronous processing via Celery & Redis.",
+          "Hybrid search engine: ElasticSearch (vector + full-text + metadata) and OpenAI embeddings.",
+          "GitLab CI/CD pipelines (tests, SonarQube, Trivy scans) and ISO 27001 compliance.",
+          "Centralised auth with Keycloak (OAuth2/OIDC/SSO), Kubernetes orchestration (Helm), observability with Prometheus/Grafana/Sentry."
         ],
         "stats": [
-          { "num": "6 yrs", "lab": "At Egis Group" },
-          { "num": "670+ GB", "lab": "Data indexed (IRIS)" },
-          { "num": "3", "lab": "AI platforms shipped" }
+          { "num": "6", "lab": "Years at Egis" },
+          { "num": "3", "lab": "Flagship platforms" },
+          { "num": "ISO 27001", "lab": "Security compliance" }
         ]
       }
     },
@@ -133,80 +145,82 @@ window.ZH_CONTENT.en = {
       "title": "Skills",
       "left": {
         "eyebrow": "Craft",
-        "title": "Technical Skills",
-        "intro": "Depth shown as proficiency, not a race to the right edge.",
+        "title": "Technical skills",
+        "intro": "Depth shown as proficiency — the result of six years in production.",
         "skills": [
-          { "name": "Backend Python / Django", "lvl": "Expert", "pct": 95 },
-          { "name": "DevSecOps & CI/CD", "lvl": "Expert", "pct": 92 },
-          { "name": "Kubernetes & Cloud (AWS)", "lvl": "Advanced", "pct": 88 },
-          { "name": "Generative AI & RAG", "lvl": "Advanced", "pct": 85 },
-          { "name": "Observability", "lvl": "Advanced", "pct": 80 },
-          { "name": "Frontend (React.js)", "lvl": "Intermediate", "pct": 60 }
+          { "name": "Python / Django", "lvl": "Expert", "pct": 95 },
+          { "name": "DevSecOps & CI/CD", "lvl": "Expert", "pct": 90 },
+          { "name": "Cloud & Kubernetes", "lvl": "Expert", "pct": 88 },
+          { "name": "Distributed systems", "lvl": "Advanced", "pct": 88 },
+          { "name": "AI / MLOps (RAG, LLM)", "lvl": "Advanced", "pct": 80 },
+          { "name": "JavaScript / Node", "lvl": "Advanced", "pct": 78 }
         ],
         "note": "Levels reflect years in practice, not a self-graded scale."
       },
       "right": {
         "eyebrow": "Stack",
-        "title": "Tools & Methods",
+        "title": "Tools & methods",
         "groups": [
-          { "label": "Languages", "tags": ["Python", "JavaScript / TypeScript", "Go", "Java", "Bash", "SQL / PLSQL"] },
-          { "label": "Cloud & Infra", "tags": ["AWS", "Kubernetes", "Terraform / Terragrunt", "Docker", "Helm", "Nginx"] },
-          { "label": "Security", "tags": ["OWASP", "SonarQube", "Trivy", "Keycloak (OAuth2/OIDC)", "ISO 27001"] },
-          { "label": "Data & Messaging", "tags": ["ElasticSearch", "PostgreSQL", "Kafka", "RabbitMQ", "Celery"] },
-          { "label": "Methods", "tags": ["GitOps", "CI/CD", "MLOps", "DevSecOps", "Mentoring & Code Review"] }
+          { "label": "Languages", "tags": ["Python", "JS / TypeScript", "Go", "Java", "Bash", "SQL / PLSQL"] },
+          { "label": "Backend & APIs", "tags": ["Django REST", "Node.js / Next.js", "FastMCP", "AWS Lambda / Zappa", "Spring MVC"] },
+          { "label": "Cloud & Infra", "tags": ["AWS", "Terraform / Terragrunt", "Kubernetes", "Docker", "Helm", "Nginx"] },
+          { "label": "DevSecOps", "tags": ["GitLab CI/CD", "ArgoCD", "GitHub Actions", "SonarQube", "Trivy"] },
+          { "label": "Messaging & Data", "tags": ["Celery", "RabbitMQ", "Kafka", "Redis", "ElasticSearch"] },
+          { "label": "Observability", "tags": ["Prometheus", "Grafana", "Sentry", "ELK Stack"] }
         ],
-        "note": "Tools change; judgement compounds. I invest most in the latter."
+        "note": "Tools change; judgement compounds. That's where I invest the most."
       }
     }
   },
   "afterword": {
     "kicker": "Continued — Beyond the Pages",
-    "title": "A few things the book",
-    "titleEm": "doesn't hold",
-    "lede": "Featured projects, academic background, a note on the work outside hours, and an open invitation to begin a conversation.",
+    "title": "A few projects the book",
+    "titleEm": "barely details",
+    "lede": "Two flagship platforms built at Egis Group, a snapshot of the stack, the languages I speak, and an open invitation to start a conversation.",
     "featured": [
       {
-        "tag": "Featured Project · 2024–2026",
-        "title": "IRIS — Large-scale document search RAG platform",
-        "desc": "Semantic search, generative AI and an LLM-based conversational chat to query 670+ GB of documents (PDF, DOCX...).",
-        "meta": ["Python/Django", "ElasticSearch", "OpenAI", "Kubernetes"],
+        "tag": "Featured Project · Egis Group",
+        "title": "IRIS — RAG document-search platform",
+        "desc": "Semantic search, generative AI and an LLM-based conversational chat over 670+ GB of documents (PDF, DOCX), for contextualised answers and better access to knowledge.",
+        "meta": ["RAG", "ElasticSearch", "OpenAI", "Django"],
         "section": "experience"
       },
       {
-        "tag": "Featured Project · 2022–2024",
+        "tag": "Featured Project · Egis Group",
         "title": "Velocity — LLM-driven artifact deployment",
-        "desc": "An MCP server (\"gitlab-gateway\") exposing an artifact-deployment service natively consumable by LLM models, with multi-tenant network isolation.",
-        "meta": ["MCP", "GitLab CI", "Docker", "Prometheus"],
-        "section": "experience"
+        "desc": "MCP server \u201cgitlab-gateway\u201d consumable by LLM agents, isolated multi-tenant deployment tunnel, dynamic Docker & GitLab CI templates.",
+        "meta": ["MCP", "Kubernetes", "GitLab CI", "Multi-tenant"],
+        "section": "education"
       }
     ],
     "certs": {
-      "tag": "Background & Milestones",
-      "title": "Selected",
+      "tag": "The stack at a glance",
+      "title": "Domains",
       "items": [
-        { "yr": "2021", "nm": "Master's in IT Project Management – DevOps Design", "by": "Passerelle des Métiers du Numérique" },
-        { "yr": "2020", "nm": "Software Engineering & Systems Integration Degree", "by": "UTBM / FST Mohammedia" },
-        { "yr": "2017", "nm": "University Diploma in Science & Technology", "by": "FST Settat" }
+        { "yr": "API", "nm": "Django REST · gRPC · FastMCP", "by": "Backend" },
+        { "yr": "Cloud", "nm": "AWS · Kubernetes · Terraform", "by": "Infra" },
+        { "yr": "CI/CD", "nm": "GitLab CI · ArgoCD · Trivy", "by": "DevSecOps" },
+        { "yr": "AI", "nm": "RAG · embeddings · ElasticSearch", "by": "MLOps" }
       ]
     },
     "testimonial": {
-      "tag": "References",
-      "quote": "References and feedback available on request.",
-      "by": "— On request"
+      "tag": "How I work",
+      "quote": "I work across the whole chain — from technical architecture to production operations — to deliver systems that are performant, secure and scalable, built to last.",
+      "by": "— Zakaria Hadi"
     },
     "interests": {
-      "tag": "Off the Clock",
-      "title": "Interests",
-      "desc": "What I come back to when I step away from the keyboard — often, it feeds the work in other ways.",
-      "items": ["Open source", "Homelab & self-hosting", "AI & LLM research", "Cybersecurity", "Running"]
+      "tag": "Languages",
+      "title": "Languages spoken",
+      "desc": "Day to day, and in professional and technical settings.",
+      "items": ["Arabic — native", "French — fluent", "English — fluent"]
     },
     "contact": {
       "tag": "Get in Touch",
       "title": "Let's build something reliable.",
-      "desc": "Open to new opportunities from late 2026 — back-end platforms, generative AI and DevSecOps consulting.",
+      "desc": "Backend & DevSecOps engineer based in Paris — open to conversations around back-end, cloud-native and AI platforms.",
       "primary": "Write to Zakaria",
-      "ghost": "Download CV (PDF)"
+      "ghost": "View GitHub profile"
     },
-    "foot": "Zakaria Hadi · Portfolio · 2026"
+    "foot": "Zakaria Hadi · Portfolio · MMXXVI"
   }
 };
