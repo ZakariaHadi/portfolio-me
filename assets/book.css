@@ -39,9 +39,7 @@
   transition: transform var(--dur-flip) var(--ease-flip);
   filter: drop-shadow(0 32px 54px rgba(0,0,0,0.26));
 }
-.book.closed { 
-  transform: translateX(calc(var(--page-w) / -2)); 
-}
+.book.closed { transform: translateX(calc(var(--page-w) / -2)); }
 
 /* page-block thickness */
 .book::before {
@@ -54,9 +52,6 @@
   border-radius: 5px;
   box-shadow: var(--sh-book);
   transform: translateZ(-14px);
-}
-.book.closed::before {
-   display: none; 
 }
 
 /* ---------- PAGES ---------- */
@@ -73,6 +68,7 @@
 .page.left  { left: 0;             --g-dir: 270deg; box-shadow: inset -18px 0 30px -20px rgba(0,0,0,0.34); border-radius: 5px 2px 2px 5px; }
 .page.right { left: var(--page-w); --g-dir: 90deg;  box-shadow: inset  18px 0 30px -20px rgba(0,0,0,0.34); border-radius: 2px 5px 5px 2px; }
 .book.closed .page.left { opacity: 0; }
+.book.closed::before { display: none; }
 
 /* ---------- PAGE CONTENT ---------- */
 .page-inner {
@@ -339,8 +335,16 @@
 /* ============================================================
    CHROME — brand, toolbar, nav, controls, progress
    ============================================================ */
+/* persistent top bar */
+.topbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 62;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; padding: 12px 24px;
+  background: color-mix(in srgb, var(--paper) 82%, transparent);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--hairline);
+}
 .brand-mark {
-  position: fixed; top: 20px; left: 24px; z-index: 60;
   display: flex; align-items: center; gap: 10px;
   font-family: var(--font-display); font-weight: 600; color: var(--ink);
   letter-spacing: -0.01em;
@@ -351,9 +355,8 @@
   font-family: var(--font-display); font-weight: 600;
 }
 
-/* top-right toolbar cluster */
+/* toolbar cluster (right side of top bar) */
 .toolbar {
-  position: fixed; top: 18px; right: 24px; z-index: 61;
   display: flex; align-items: center; gap: 8px;
 }
 .tool-btn {
@@ -431,7 +434,7 @@
 /* ============================================================
    CHROME FADE — when scrolled past the book
    ============================================================ */
-.quicknav, .turn, .progress, .hint, .brand-mark, .toolbar, .scroll-prompt {
+.quicknav, .turn, .progress, .hint, .scroll-prompt {
   transition: opacity 0.45s var(--ease-soft), transform 0.45s var(--ease-soft);
 }
 body.past-book .quicknav,
@@ -439,7 +442,6 @@ body.past-book .turn,
 body.past-book .progress,
 body.past-book .hint,
 body.past-book .scroll-prompt { opacity: 0; pointer-events: none; }
-body.past-book .brand-mark { opacity: 0.6; }
 
 .scroll-prompt {
   position: fixed; left: 50%; bottom: 60px; transform: translateX(-50%);
@@ -583,10 +585,12 @@ body.past-book .brand-mark { opacity: 0.6; }
 .mobile-only { display: none; }
 
 @media (max-width: 860px) {
-  .stage, .book-wrap, .turn, .quicknav, .hint, .progress { display: none !important; }
-  .mobile-only { display: block; }
+  .stage, .book-wrap, .turn, .quicknav, .hint, .progress, .scroll-prompt, .afterword { display: none !important; }
+  .mobile-only { display: block; padding-top: 55px; }
   body { background: var(--paper); }
-  .toolbar { top: auto; }
+  .topbar { padding: 11px 16px; }
+  .toolbar #dsLinkLabel { display: none; }
+  .mobile-only .m-nav { top: 55px; }
 }
 
 .mobile-only .m-nav {
